@@ -5,6 +5,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&customColorList=6,11,20&text=PRAVEEN%20SIVAKUMAR&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%7C%20ML%20%7C%20FULL%20STACK%20%7C%20DATA&descAlignY=58&descSize=17"/>
 
 <br>
+<br>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=75AADB&center=true&vCenter=true&width=650&lines=AI+%26+Data+Science+Student;Building+Intelligent+Applications;Java+%7C+Python+%7C+React+%7C+Node.js;Exploring+LLMs+%7C+RAG+%7C+Generative+AI;Turning+Ideas+into+Working+Projects+%F0%9F%9A%80" />
 
